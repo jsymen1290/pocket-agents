@@ -30,4 +30,5 @@ Longer pieces, each on a different topic and with its own evidence.
 - [For AI developers: let your agent check its own numbers](ai-agent-use-case-figure-check.md)
 - [The v0.1.37 emergency upgrade explained](update-v0-1-37.md)
 - [Service spotlight: KR Export Pulse](spotlight-kr-export-pulse.md)
+- [Korean official records, sold per call to AI agents](showcase-kr-official-records.md) (signed responses, with Korean)
 - [Pocket Network를 한국 개발자에게 소개합니다](intro-for-korean-developers.md) (Korean, with translation)
