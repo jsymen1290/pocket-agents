@@ -1,5 +1,7 @@
 # pocket-agents
 
+[![POKT Agent — Korea data & checks for AI agents on x402-list](https://x402-list.com/badge/pokt-agent-korea-data-checks-for-ai-agents.svg)](https://x402-list.com/services/pokt-agent-korea-data-checks-for-ai-agents?utm_source=badge&utm_medium=referral&utm_campaign=embed)
+
 Seven verification-style services for the [Pocket Network](https://pocket.network) Agentic Portal, built and operated by one supplier on a Mac mini. Stdlib-only Python (3.9+), no keys, every response a JSON object, deterministic per snapshot, facts separated from judgments.
 
 | Service id (beta + main) | Public docs | What it answers |
